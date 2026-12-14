@@ -1,7 +1,7 @@
 Package: segue
 Type: Package
 Title: This package assists users with the selection, computation and visualisation of urban segregation
-Version: 0.1.0
+Version: 0.1.0.9000
 Authors@R: c(
     person(
       "Cottineau-Mugadza", "Clémentine",
@@ -29,3 +29,4 @@ LazyData: true
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
