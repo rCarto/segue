@@ -1,7 +1,7 @@
 Package: segue
 Type: Package
 Title: This package assists users with the selection, computation and visualisation of urban segregation
-Version: 0.1.0
+Version: 0.1.0.9000
 Authors@R: c(
     person(
       "Cottineau-Mugadza", "Clémentine",
@@ -25,10 +25,10 @@ Description: This package is a community-led initiative to assist with segregati
     The visualisation of segregation is supported by existing packages and distinguished into local and global plots.
 License: Apache License (>= 2)
 Encoding: UTF-8
-LazyData: true
 Suggests: 
     knitr,
     rmarkdown,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.2
