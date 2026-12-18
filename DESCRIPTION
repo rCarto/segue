@@ -25,6 +25,7 @@ Description: This package is a community-led initiative to assist with segregati
     The visualisation of segregation is supported by existing packages and distinguished into local and global plots.
 License: Apache License (>= 2)
 Encoding: UTF-8
+LazyData: true
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
